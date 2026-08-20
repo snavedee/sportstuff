@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "539184493916",
+    "project_id": "matchpredict-pro",
+    "storage_bucket": "matchpredict-pro.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:539184493916:android:c96ddd6ac127a19010bd99",
+        "android_client_info": {
+          "package_name": "com.matchpredict.pro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzzYn5mtcU50IGEoQ687wUa6jsNYFBU_c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

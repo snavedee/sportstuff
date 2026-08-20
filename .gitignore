@@ -1,0 +1,39 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+# Keystore files
+*.jks
+*.keystore
+
+# Keystore config
+keystore.properties
+
+
+# Android Studio / Kotlin
+.idea/
+.kotlin/
+
+# Signing / certificates
+*.pem
+
+
+# Build logs
+build_output.txt
+
+# Release/build artifacts
+app/release/
+
+# App credentials
+app/src/main/assets/adi-registration.properties
